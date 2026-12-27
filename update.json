@@ -1,1 +1,11 @@
-{"version":"1.0","link":"https://t.me/freestorechannel","notes":"","force":false}
+{
+  "version": "1.0",
+  "link": "https://t.me/freestorechannel",
+  "notes": "አዲስ ሰርቨር ገብቷል",
+  "ssh": {
+    "Host": "depusa.depwise.sbs",
+    "Port": "443",
+    "User": "Lijrafi1344",
+    "Pass": "Freestore098"
+  }
+}
