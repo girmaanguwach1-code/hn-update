@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "force": false,
+  "force": true,
   "link": "https://t.me/FreeStoreChannel/4895",
   "notes": "UDP Custom server added",
   "servers": [
