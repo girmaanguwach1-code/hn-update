@@ -1,12 +1,21 @@
 {
   "version": "1.1",
-  "force": true,
+  "force": false,
   "link": "https://t.me/FreeStoreChannel/4895",
-  "notes": "አዲስ ሰርቨር ገብቷል",
-  "ssh": {
-    "Host": "depusa.depwise.sbs",
-    "Port": "443",
-    "User": "Lijrafi1344",
-    "Pass": "Freestore098"
-  }
+  "notes": "UDP Custom server added",
+  "servers": [
+    {
+      "name": "Finland 1 - UDP & SSH",
+      "loc": "Helsinki, Finland",
+      "code": "FI",
+      "host": "fi1.sshdtun.site",
+      "port": 443,
+      "user": "sshmax-lijrafire3223",
+      "pass": "freestore5563d",
+      "udp_host": "fi1.sshdtun.site",
+      "udp_port": "1-65535",
+      "udp_user": "sshmax-lijrafire3223",
+      "udp_pass": "sshmax-lijrafire3223"
+    }
+  ]
 }
