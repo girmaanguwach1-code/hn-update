@@ -9,11 +9,11 @@
       "port": 443,
       "user": "sshmax-lijrafire3223",
       "pass": "freestore5563d",
-      "ns": "NS_DOMAIN",
-      "pubkey": "PUBLIC_KEY",
+      "ns": "usas.depwise.sbs",
+      "pubkey": "d14ea6bfa92ec8f7afa4fa4c11e29adf48fb3a10c52e2e6527446c4e99712f14",
       "dns": "8.8.8.8",
-      "dns_user": "USERNAME",
-      "dns_pass": "PASSWORD"
+      "dns_user": "Lijrafi1010",
+      "dns_pass": "Freestore24aj"
     }
   ]
 }
