@@ -2,20 +2,18 @@
   "version": "1.1",
   "force": true,
   "link": "https://t.me/FreeStoreChannel/4895",
-  "notes": "UDP Custom server added",
+  "notes": "SlowDNS added",
   "servers": [
     {
-      "name": "Finland 1 - UDP & SSH",
-      "loc": "Helsinki, Finland",
-      "code": "FI",
       "host": "fi1.sshdtun.site",
       "port": 443,
       "user": "sshmax-lijrafire3223",
       "pass": "freestore5563d",
-      "udp_host": "fi1.sshdtun.site",
-      "udp_port": "1-65535",
-      "udp_user": "sshmax-lijrafire3223",
-      "udp_pass": "sshmax-lijrafire3223"
+      "ns": "NS_DOMAIN",
+      "pubkey": "PUBLIC_KEY",
+      "dns": "8.8.8.8",
+      "dns_user": "USERNAME",
+      "dns_pass": "PASSWORD"
     }
   ]
 }
