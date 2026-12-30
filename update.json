@@ -16,10 +16,10 @@
       "dns_pass": "Freestore24aj"
     },
     {
-      "host": "SERVER_2_HOST",
+      "host": "fi1.sshtun.site",
       "port": 443,
-      "user": "SERVER_2_USER",
-      "pass": "SERVER_2_PASS",
+      "user": "sshmax-gdhdhhshs",
+      "pass": "gshsjsjsjan",
       "ns": "SERVER_2_NS",
       "pubkey": "SERVER_2_PUBKEY",
       "dns": "8.8.8.8",
@@ -27,10 +27,10 @@
       "dns_pass": "SERVER_2_DNS_PASS"
     },
     {
-      "host": "SERVER_3_HOST",
+      "host": "us1.vpntun.site",
       "port": 443,
-      "user": "SERVER_3_USER",
-      "pass": "SERVER_3_PASS",
+      "user": "vpnhack-hfjskshsgvs",
+      "pass": "gdjdkskalka",
       "ns": "SERVER_3_NS",
       "pubkey": "SERVER_3_PUBKEY",
       "dns": "8.8.8.8",
