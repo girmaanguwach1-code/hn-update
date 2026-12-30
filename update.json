@@ -38,10 +38,10 @@
       "dns_pass": "SERVER_3_DNS_PASS"
     },
     {
-      "host": "SERVER_4_HOST",
+      "host": "fr1.sshtun.site",
       "port": 443,
-      "user": "SERVER_4_USER",
-      "pass": "SERVER_4_PASS",
+      "user": "sshmax-faer4edcvb",
+      "pass": "figfe2rhkk",
       "ns": "SERVER_4_NS",
       "pubkey": "SERVER_4_PUBKEY",
       "dns": "8.8.8.8",
@@ -49,10 +49,10 @@
       "dns_pass": "SERVER_4_DNS_PASS"
     },
     {
-      "host": "SERVER_5_HOST",
+      "host": "nl1.sshtun.site",
       "port": 443,
-      "user": "SERVER_5_USER",
-      "pass": "SERVER_5_PASS",
+      "user": "sshmax-rakkjgftyuj",
+      "pass": "hhjjgrscvfi",
       "ns": "SERVER_5_NS",
       "pubkey": "SERVER_5_PUBKEY",
       "dns": "8.8.8.8",
