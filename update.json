@@ -14,6 +14,50 @@
       "dns": "8.8.8.8",
       "dns_user": "Lijrafi1010",
       "dns_pass": "Freestore24aj"
+    },
+    {
+      "host": "SERVER_2_HOST",
+      "port": 443,
+      "user": "SERVER_2_USER",
+      "pass": "SERVER_2_PASS",
+      "ns": "SERVER_2_NS",
+      "pubkey": "SERVER_2_PUBKEY",
+      "dns": "8.8.8.8",
+      "dns_user": "SERVER_2_DNS_USER",
+      "dns_pass": "SERVER_2_DNS_PASS"
+    },
+    {
+      "host": "SERVER_3_HOST",
+      "port": 443,
+      "user": "SERVER_3_USER",
+      "pass": "SERVER_3_PASS",
+      "ns": "SERVER_3_NS",
+      "pubkey": "SERVER_3_PUBKEY",
+      "dns": "8.8.8.8",
+      "dns_user": "SERVER_3_DNS_USER",
+      "dns_pass": "SERVER_3_DNS_PASS"
+    },
+    {
+      "host": "SERVER_4_HOST",
+      "port": 443,
+      "user": "SERVER_4_USER",
+      "pass": "SERVER_4_PASS",
+      "ns": "SERVER_4_NS",
+      "pubkey": "SERVER_4_PUBKEY",
+      "dns": "8.8.8.8",
+      "dns_user": "SERVER_4_DNS_USER",
+      "dns_pass": "SERVER_4_DNS_PASS"
+    },
+    {
+      "host": "SERVER_5_HOST",
+      "port": 443,
+      "user": "SERVER_5_USER",
+      "pass": "SERVER_5_PASS",
+      "ns": "SERVER_5_NS",
+      "pubkey": "SERVER_5_PUBKEY",
+      "dns": "8.8.8.8",
+      "dns_user": "SERVER_5_DNS_USER",
+      "dns_pass": "SERVER_5_DNS_PASS"
     }
   ]
 }
